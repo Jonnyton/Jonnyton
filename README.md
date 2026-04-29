@@ -41,9 +41,13 @@ Those projects started as fiction-writing daemons, but the real problem became m
 
 ### Echoes Of The Cosmos
 
-An open science-fantasy universe project that should stand as its own public universe. The early public surface lives on Reddit, and the future version should use Workflow live state as the contribution, review, and canon-promotion layer.
+An open science-fantasy universe project that stands as its own public universe. It is now wired into Workflow as the first public-source intake example: Reddit/RSS source material is imported into a live Workflow universe, routed through a contribution branch, and gated before anything becomes canon.
 
 Reddit: https://www.reddit.com/r/EchoesoftheCosmos/
+
+Workflow universe: `echoes-of-the-cosmos`
+
+Intake branch: `f8053c7ae22a`
 
 ### Agent Workspace Seed
 
